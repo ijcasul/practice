@@ -1,0 +1,9 @@
+{
+    "id": 102,
+    "first_name": "Maria",
+    "last_name": "Santos",
+    "email": "maria.santos@example.com",
+    "phone": "+63-917-123-4568",
+    "gender": "female",
+    "birthdate": "1995-01-21"
+  }

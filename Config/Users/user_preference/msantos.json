@@ -1,0 +1,13 @@
+{
+    "user_id": 102,
+    "preferences": {
+      "language": "English",
+      "theme": "light",
+      "notifications": {
+        "email": true,
+        "sms": false,
+        "push": false
+      },
+      "interests": ["fashion", "food", "photography"]
+    }
+  }

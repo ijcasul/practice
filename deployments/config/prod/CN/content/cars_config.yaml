@@ -1,0 +1,75 @@
+cars:
+  - id: 1
+    make: Toyota
+    model: Corolla
+    year: 2021
+    speed_limit: 100  # km/h
+    engine:
+      type: petrol
+      horsepower: 139
+    range_km: 700
+    features:
+      - cruise_control
+      - backup_camera
+      - bluetooth
+    registered: true
+
+  - id: 2
+    make: Tesla
+    model: Model 3
+    year: 2023
+    speed_limit: 120  # km/h
+    engine:
+      type: electric
+      horsepower: 283
+    range_km: 490
+    features:
+      - autopilot
+      - touchscreen
+      - over_the_air_updates
+    registered: true
+
+  - id: 3
+    make: Ford
+    model: F-150
+    year: 2020
+    speed_limit: 90  # km/h
+    engine:
+      type: diesel
+      horsepower: 250
+    range_km: 800
+    features:
+      - towing_package
+      - lane_assist
+      - bed_liner
+    registered: false
+
+  - id: 4
+    make: Honda
+    model: Civic
+    year: 2022
+    speed_limit: 110  # km/h
+    engine:
+      type: petrol
+      horsepower: 158
+    range_km: 720
+    features:
+      - eco_mode
+      - rear_camera
+      - adaptive_cruise
+    registered: true
+
+  - id: 5
+    make: BMW
+    model: X5
+    year: 2021
+    speed_limit: 130  # km/h
+    engine:
+      type: hybrid
+      horsepower: 389
+    range_km: 740
+    features:
+      - leather_seats
+      - navigation
+      - sunroof
+    registered: false

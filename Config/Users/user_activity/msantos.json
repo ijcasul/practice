@@ -1,0 +1,8 @@
+{
+    "user_id": 102,
+    "activity_log": [
+      { "timestamp": "2025-05-19T13:05:00Z", "activity": "Signed up" },
+      { "timestamp": "2025-05-19T13:15:45Z", "activity": "Updated profile" },
+      { "timestamp": "2025-05-19T13:20:00Z", "activity": "Uploaded photo" }
+    ]
+  }

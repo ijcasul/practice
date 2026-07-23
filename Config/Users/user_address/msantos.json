@@ -1,0 +1,11 @@
+{
+    "user_id": 102,
+    "address": {
+      "street": "892 Lakandula Ave.",
+      "barangay": "Sto. Niño",
+      "city": "Manila",
+      "province": "Metro Manila",
+      "zip_code": "1109",
+      "country": "Philippines"
+    }
+}

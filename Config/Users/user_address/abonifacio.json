@@ -1,0 +1,11 @@
+{
+    "user_id": 103,
+    "address": {
+      "street": "789 Marino Blvd.",
+      "barangay": "Loyola Heights",
+      "city": "Quezon City",
+      "province": "Metro Manila",
+      "zip_code": "1108",
+      "country": "Philippines"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "user_id": 104,
+    "preferences": {
+      "language": "English",
+      "theme": "dark",
+      "notifications": {
+        "email": true,
+        "sms": true,
+        "push": true
+      },
+      "interests": ["gaming", "movies", "science"]
+    }
+  }

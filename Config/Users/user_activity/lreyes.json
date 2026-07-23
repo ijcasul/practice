@@ -1,0 +1,8 @@
+{
+    "user_id": 104,
+    "activity_log": [
+      { "timestamp": "2025-05-21T09:00:00Z", "activity": "Logged in" },
+      { "timestamp": "2025-05-21T09:02:00Z", "activity": "Watched tutorial" },
+      { "timestamp": "2025-05-21T09:45:00Z", "activity": "Completed quiz" }
+    ]
+  }

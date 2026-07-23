@@ -1,0 +1,13 @@
+{
+    "user_id": 101,
+    "preferences": {
+      "language": "Filipino",
+      "theme": "dark",
+      "notifications": {
+        "email": true,
+        "sms": false,
+        "push": false
+      },
+      "interests": ["fitness", "technology", "travel"]
+    }
+  }

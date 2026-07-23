@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Alice Johnson",
+    "age": 29,
+    "birthday": "1996-02-15",
+    "email": "alice.j@email.com",
+    "phone": "555-1234",
+    "address": "123 Elm St, Springfield"
+  },
+  {
+    "name": "Bob Smith",
+    "age": 34,
+    "birthday": "1991-08-22",
+    "email": "bob.smith@email.com",
+    "phone": "555-5678",
+    "address": "456 Oak St, Rivertown"
+  },
+  {
+    "name": "Charlie Lee",
+    "age": 25,
+    "birthday": "1999-11-10",
+    "email": "charlie.lee@email.com",
+    "phone": "555-9012",
+    "address": "789 Pine St, Brookfield"
+  },
+  {
+    "name": "Diana King",
+    "age": 41,
+    "birthday": "1984-07-09",
+    "email": "diana.k@email.com",
+    "phone": "555-3456",
+    "address": "135 Maple St, Lakeside"
+  },
+  {
+    "name": "Evan Gomez",
+    "age": 30,
+    "birthday": "1995-03-12",
+    "email": "evan.g@email.com",
+    "phone": "555-7890",
+    "address": "246 Birch St, Hilltown"
+  },
+  {
+    "name": "Fiona Adams",
+    "age": 27,
+    "birthday": "1998-12-01",
+    "email": "fiona.adams@email.com",
+    "phone": "555-2345",
+    "address": "357 Cedar St, Greenfield"
+  },
+  {
+    "name": "George West",
+    "age": 38,
+    "birthday": "1987-04-27",
+    "email": "george.w@email.com",
+    "phone": "555-6789",
+    "address": "468 Ash St, Redwood"
+  },
+  {
+    "name": "Helen Park",
+    "age": 31,
+    "birthday": "1994-05-18",
+    "email": "helen.p@email.com",
+    "phone": "555-4321",
+    "address": "579 Willow St, Fairview"
+  },
+  {
+    "name": "Ivan Brooks",
+    "age": 22,
+    "birthday": "2003-09-30",
+    "email": "ivan.b@email.com",
+    "phone": "555-8765",
+    "address": "680 Cherry St, Westfield"
+  },
+  {
+    "name": "Julia Chen",
+    "age": 35,
+    "birthday": "1990-01-05",
+    "email": "julia.c@email.com",
+    "phone": "555-2109",
+    "address": "791 Poplar St, Eastwood"
+  }
+]
+

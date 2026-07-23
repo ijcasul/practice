@@ -1,0 +1,11 @@
+{
+    "user_id": 104,
+    "address": {
+      "street": "321 Rizal St.",
+      "barangay": "Tibagan",
+      "city": "San Juan",
+      "province": "Metro Manila",
+      "zip_code": "1500",
+      "country": "Philippines"
+    }
+}

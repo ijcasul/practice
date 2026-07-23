@@ -1,0 +1,11 @@
+    {
+      "user_id": 101,
+      "address": {
+        "street": "321 Mabolo St.",
+        "barangay": "San Isidro",
+        "city": "Quezon City",
+        "province": "Metro Manila",
+        "zip_code": "1100",
+        "country": "Philippines"
+      }
+    }
